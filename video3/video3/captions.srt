@@ -1,0 +1,443 @@
+1
+00:00:02,560 --> 00:00:05,630
+A school replied at 11 PM, asking for a
+
+2
+00:00:05,650 --> 00:00:06,460
+meeting.
+
+3
+00:00:06,480 --> 00:00:08,970
+By morning, a reply with three free time
+
+4
+00:00:08,990 --> 00:00:10,720
+slots was waiting for me.
+
+5
+00:00:11,250 --> 00:00:13,570
+And I never opened my calendar.
+
+6
+00:00:13,590 --> 00:00:14,050
+Here's how.
+
+7
+00:00:14,070 --> 00:00:16,810
+Last week, I showed you how Claude writes
+
+8
+00:00:16,830 --> 00:00:18,840
+111 personal sales emails in one evening.
+
+9
+00:00:18,860 --> 00:00:21,170
+But sending is the easy part.
+
+10
+00:00:21,190 --> 00:00:23,740
+The real work starts when people reply.
+
+11
+00:00:23,760 --> 00:00:25,930
+A dean writes back at night,
+
+12
+00:00:25,950 --> 00:00:28,080
+or while I'm teaching a class.
+
+13
+00:00:28,590 --> 00:00:30,230
+If I answer two days later,
+
+14
+00:00:30,250 --> 00:00:31,720
+the moment is gone.
+
+15
+00:00:31,740 --> 00:00:33,360
+So I gave my AI a second job,
+
+16
+00:00:33,380 --> 00:00:34,800
+reading the replies.
+
+17
+00:00:34,820 --> 00:00:38,440
+Twice a day, on weekdays, my reply checker
+
+18
+00:00:38,460 --> 00:00:38,940
+wakes up.
+
+19
+00:00:38,960 --> 00:00:42,250
+It opens my inbox and looks only at replies
+
+20
+00:00:42,270 --> 00:00:44,060
+from schools in my lead sheet.
+
+21
+00:00:44,080 --> 00:00:46,620
+Then it sorts each one into a simple
+
+22
+00:00:46,640 --> 00:00:47,260
+question.
+
+23
+00:00:47,280 --> 00:00:49,970
+What does this person want?
+
+24
+00:00:49,990 --> 00:00:50,670
+One, a meeting.
+
+25
+00:00:50,690 --> 00:00:53,350
+Two, more details, like the price or the
+
+26
+00:00:53,370 --> 00:00:55,590
+course outline. Three:
+
+27
+00:00:55,610 --> 00:00:57,550
+No, thank you. And four:
+
+28
+00:00:57,570 --> 00:01:00,170
+an email that bounced, because the address
+
+29
+00:01:00,190 --> 00:01:01,430
+doesn't work anymore.
+
+30
+00:01:01,890 --> 00:01:04,340
+Each type gets a different answer.
+
+31
+00:01:04,360 --> 00:01:06,460
+And every answer starts as a draft.
+
+32
+00:01:06,720 --> 00:01:08,600
+Let's take the best kind of reply:
+
+33
+00:01:08,620 --> 00:01:10,570
+"Can we schedule a presentation?"
+
+34
+00:01:10,790 --> 00:01:13,830
+First, Claude checks my Google Calendar.
+
+35
+00:01:13,910 --> 00:01:16,110
+It looks for free times during school hours
+
+36
+00:01:16,130 --> 00:01:18,090
+and skips anything that's already booked.
+
+37
+00:01:18,110 --> 00:01:20,510
+Then it picks three options.
+
+38
+00:01:20,530 --> 00:01:22,990
+on different days so the school has a real
+
+39
+00:01:23,010 --> 00:01:23,910
+choice.
+
+40
+00:01:24,040 --> 00:01:25,830
+It writes the reply in the same email
+
+41
+00:01:25,850 --> 00:01:27,620
+thread, thanks them by name,
+
+42
+00:01:27,640 --> 00:01:29,900
+and says the presentation takes about 15
+
+43
+00:01:29,920 --> 00:01:30,580
+minutes online.
+
+44
+00:01:30,600 --> 00:01:33,700
+When I wake up, the draft is just sitting
+
+45
+00:01:33,720 --> 00:01:34,380
+there.
+
+46
+00:01:34,400 --> 00:01:36,150
+I read it, and I press send.
+
+47
+00:01:36,270 --> 00:01:38,220
+Not every reply is a yes.
+
+48
+00:01:38,240 --> 00:01:41,550
+Some schools say, "Please send more details."
+
+49
+00:01:41,650 --> 00:01:43,920
+For those, Claude answers the question they
+
+50
+00:01:43,940 --> 00:01:46,300
+actually asked, attaches the right PDF for
+
+51
+00:01:46,320 --> 00:01:48,130
+the programs that school offers,
+
+52
+00:01:48,150 --> 00:01:50,440
+and still offers two times to meet.
+
+53
+00:01:51,020 --> 00:01:52,000
+Other schools say no.
+
+54
+00:01:52,020 --> 00:01:52,980
+That's fine.
+
+55
+00:01:53,000 --> 00:01:55,700
+Claude drafts a short, polite thank you and
+
+56
+00:01:55,720 --> 00:01:58,180
+leaves the door open for next school year.
+
+57
+00:01:58,680 --> 00:02:01,040
+Then it marks that school "Not interested"
+
+58
+00:02:01,060 --> 00:02:03,510
+in my lead sheet, so it never gets a
+
+59
+00:02:03,530 --> 00:02:05,150
+follow-up again.
+
+60
+00:02:05,170 --> 00:02:07,230
+Saying no nicely protects your name.
+
+61
+00:02:07,600 --> 00:02:09,850
+Now, the one most people ignore,
+
+62
+00:02:09,870 --> 00:02:10,960
+bounced emails.
+
+63
+00:02:11,070 --> 00:02:13,310
+School addresses change all the time.
+
+64
+00:02:13,390 --> 00:02:16,190
+When a proposal bounces Claude goes to that
+
+65
+00:02:16,210 --> 00:02:17,520
+school's official website.
+
+66
+00:02:17,540 --> 00:02:19,620
+finds the current contact address and
+
+67
+00:02:19,640 --> 00:02:21,510
+drafts a fresh email to the new one.
+
+68
+00:02:22,180 --> 00:02:24,180
+It also notes the old address as inactive
+
+69
+00:02:24,200 --> 00:02:26,360
+in my sheet, so we never use it again.
+
+70
+00:02:26,380 --> 00:02:28,920
+A bounce isn't a dead end.
+
+71
+00:02:29,010 --> 00:02:30,490
+It's just a wrong door.
+
+72
+00:02:30,600 --> 00:02:31,430
+No lead lost.
+
+73
+00:02:31,450 --> 00:02:34,280
+Here's the part I want you to remember.
+
+74
+00:02:34,380 --> 00:02:36,090
+My AI reads every reply.
+
+75
+00:02:36,110 --> 00:02:38,100
+It checks my calendar.
+
+76
+00:02:38,120 --> 00:02:40,760
+It writes the answer, but it never sends.
+
+77
+00:02:40,780 --> 00:02:43,380
+Every reply waits in my drafts until I read
+
+78
+00:02:43,400 --> 00:02:44,120
+it.
+
+79
+00:02:44,140 --> 00:02:44,350
+Why?
+
+80
+00:02:44,370 --> 00:02:47,360
+Because a reply to a school is a promise.
+
+81
+00:02:47,480 --> 00:02:49,640
+A time, a price, a person.
+
+82
+00:02:49,820 --> 00:02:51,570
+One wrong time slot, and I've stood up a
+
+83
+00:02:51,590 --> 00:02:52,460
+dean.
+
+84
+00:02:52,480 --> 00:02:55,270
+So the AI does 90% of the work and I keep
+
+85
+00:02:55,290 --> 00:02:56,320
+the last 10.
+
+86
+00:02:57,080 --> 00:02:59,240
+And here's how I find those drafts.
+
+87
+00:02:59,360 --> 00:03:01,940
+Every morning at 6:43, my phone gets a
+
+88
+00:03:01,960 --> 00:03:03,110
+short briefing.
+
+89
+00:03:03,380 --> 00:03:04,310
+Who replied.
+
+90
+00:03:04,330 --> 00:03:06,510
+Which drafts are waiting for me.
+
+91
+00:03:06,770 --> 00:03:08,640
+And what's on my calendar today?
+
+92
+00:03:08,870 --> 00:03:10,350
+I read it with my coffee.
+
+93
+00:03:10,620 --> 00:03:13,060
+In five minutes, I know exactly what needs
+
+94
+00:03:13,080 --> 00:03:15,200
+my answer, and I press send on the ones
+
+95
+00:03:15,220 --> 00:03:16,210
+that are ready.
+
+96
+00:03:16,810 --> 00:03:19,540
+So remember the rule, Claude prepares.
+
+97
+00:03:19,650 --> 00:03:21,150
+I approve, then it sends.
+
+98
+00:03:21,170 --> 00:03:23,100
+Replies are where the deals happen,
+
+99
+00:03:23,120 --> 00:03:25,550
+and now none of mine wait for days.
+
+100
+00:03:26,020 --> 00:03:27,730
+If you want to set this up for your
+
+101
+00:03:27,750 --> 00:03:29,800
+business, every prompt from this video is
+
+102
+00:03:29,820 --> 00:03:30,900
+in my playbook.
+
+103
+00:03:31,600 --> 00:03:33,460
+The link is in the description.
+
+104
+00:03:33,480 --> 00:03:34,500
+Not ready yet?
+
+105
+00:03:34,520 --> 00:03:36,740
+There's a free starter pack with 10 of my
+
+106
+00:03:36,760 --> 00:03:38,790
+sales prompts, also linked below.
+
+107
+00:03:39,380 --> 00:03:41,650
+And subscribe, because next week I'll show
+
+108
+00:03:41,670 --> 00:03:43,010
+you my command center:
+
+109
+00:03:43,160 --> 00:03:44,940
+A little pixel office where my AI agents
+
+110
+00:03:44,960 --> 00:03:47,430
+walk to their rooms when they have work.
+
+111
+00:03:48,160 --> 00:03:49,060
+See you then!
