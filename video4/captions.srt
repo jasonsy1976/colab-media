@@ -1,0 +1,395 @@
+1
+00:00:02,560 --> 00:00:05,420
+These little characters are my AI staff.
+
+2
+00:00:05,440 --> 00:00:08,140
+When one has work, it walks to its room.
+
+3
+00:00:08,160 --> 00:00:10,540
+When it's done, it goes to the lounge.
+
+4
+00:00:10,560 --> 00:00:13,100
+And every number on this screen is live.
+
+5
+00:00:13,120 --> 00:00:14,860
+Let me show you around.
+
+6
+00:00:14,880 --> 00:00:17,110
+Hi, I'm Jefferson from CoLab.
+
+7
+00:00:17,280 --> 00:00:19,500
+We teach airline reservations and hotel
+
+8
+00:00:19,520 --> 00:00:21,340
+systems to college students.
+
+9
+00:00:21,360 --> 00:00:24,320
+In the last few videos, you met my agents.
+
+10
+00:00:24,400 --> 00:00:27,500
+One finds schools. One writes proposals.
+
+11
+00:00:27,520 --> 00:00:29,660
+One sends them in safe batches.
+
+12
+00:00:29,680 --> 00:00:31,500
+And one reads the replies.
+
+13
+00:00:31,520 --> 00:00:32,860
+But here's the problem.
+
+14
+00:00:32,880 --> 00:00:34,540
+When you have a whole team of helpers
+
+15
+00:00:34,560 --> 00:00:36,700
+working in Gmail, Calendar and Google
+
+16
+00:00:36,720 --> 00:00:38,780
+Sheets, you lose track fast.
+
+17
+00:00:39,120 --> 00:00:41,580
+Who replied? What's waiting for me?
+
+18
+00:00:41,600 --> 00:00:43,170
+Did the batch go out?
+
+19
+00:00:43,200 --> 00:00:45,340
+So I asked Claude to build me one screen
+
+20
+00:00:45,360 --> 00:00:47,260
+that answers all of that.
+
+21
+00:00:47,280 --> 00:00:49,180
+This is my Command Center.
+
+22
+00:00:49,200 --> 00:00:51,900
+It has a few tabs. Home shows today's
+
+23
+00:00:51,920 --> 00:00:54,200
+mission, and how many things need me.
+
+24
+00:00:54,320 --> 00:00:55,980
+Sales shows my funnel:
+
+25
+00:00:56,000 --> 00:00:58,780
+schools found, proposals sent, replies,
+
+26
+00:00:58,800 --> 00:01:00,790
+meetings, and signed deals.
+
+27
+00:01:01,040 --> 00:01:03,730
+Agents is the pixel office you just saw.
+
+28
+00:01:03,760 --> 00:01:06,140
+Content tracks my YouTube videos and this
+
+29
+00:01:06,160 --> 00:01:08,860
+week's posts. And on my phone, there's a
+
+30
+00:01:08,880 --> 00:01:11,580
+simple version: drafts waiting, follow-ups
+
+31
+00:01:11,600 --> 00:01:14,060
+due, and my next presentation.
+
+32
+00:01:14,080 --> 00:01:16,300
+I don't open five apps anymore.
+
+33
+00:01:16,320 --> 00:01:18,940
+I open one. So where do the numbers come
+
+34
+00:01:18,960 --> 00:01:21,420
+from? Nothing is typed by hand.
+
+35
+00:01:21,440 --> 00:01:24,140
+The dashboard reads my Gmail for replies,
+
+36
+00:01:24,160 --> 00:01:26,200
+and for drafts waiting for me.
+
+37
+00:01:26,320 --> 00:01:28,540
+It reads my Google Calendar for my next
+
+38
+00:01:28,560 --> 00:01:31,310
+school presentation, with a countdown.
+
+39
+00:01:31,520 --> 00:01:33,500
+And it reads my lead sheet in Google
+
+40
+00:01:33,520 --> 00:01:36,220
+Sheets: every school, its status, and when
+
+41
+00:01:36,240 --> 00:01:38,050
+the next follow-up is due.
+
+42
+00:01:38,320 --> 00:01:40,700
+It even works out my reply rate by region
+
+43
+00:01:40,720 --> 00:01:43,580
+and by program. So I can see where my
+
+44
+00:01:43,600 --> 00:01:46,070
+emails work, and where they don't.
+
+45
+00:01:46,240 --> 00:01:48,780
+And it only uses tools I already have.
+
+46
+00:01:48,800 --> 00:01:51,980
+No paid software. Just Gmail, Calendar,
+
+47
+00:01:52,000 --> 00:01:54,860
+and Sheets. Now, the fun part.
+
+48
+00:01:54,880 --> 00:01:57,020
+Each agent is a little pixel character in
+
+49
+00:01:57,040 --> 00:02:00,540
+a 3D office. The Lead Finder has a room.
+
+50
+00:02:00,560 --> 00:02:02,700
+The Proposal Writer has a room.
+
+51
+00:02:02,720 --> 00:02:05,180
+So do the Batch Sender, the Reply Checker,
+
+52
+00:02:05,200 --> 00:02:06,820
+and the Morning Briefing.
+
+53
+00:02:06,960 --> 00:02:09,420
+When an agent has a job, it walks to its
+
+54
+00:02:09,440 --> 00:02:11,260
+room and starts working.
+
+55
+00:02:11,280 --> 00:02:13,420
+When it's done, it walks to the lounge and
+
+56
+00:02:13,440 --> 00:02:15,020
+chats with the others in little speech
+
+57
+00:02:15,040 --> 00:02:17,820
+bubbles. It looks like a game.
+
+58
+00:02:17,840 --> 00:02:19,420
+But it's not decoration.
+
+59
+00:02:19,440 --> 00:02:21,500
+One look tells me who's busy, who's
+
+60
+00:02:21,520 --> 00:02:23,830
+finished, and who hasn't run today.
+
+61
+00:02:24,160 --> 00:02:26,220
+I got the idea from a free extension
+
+62
+00:02:26,240 --> 00:02:28,620
+called Pixel Agents for VS Code.
+
+63
+00:02:28,880 --> 00:02:30,700
+It shows coding agents as little
+
+64
+00:02:30,720 --> 00:02:32,390
+characters at their desks.
+
+65
+00:02:32,480 --> 00:02:34,540
+And I thought: why not do that for my
+
+66
+00:02:34,560 --> 00:02:37,820
+sales team? So I described it to Claude,
+
+67
+00:02:37,840 --> 00:02:40,720
+in plain words, and it built my office.
+
+68
+00:02:40,800 --> 00:02:42,780
+You don't need to be a programmer to have
+
+69
+00:02:42,800 --> 00:02:44,940
+one. You just need to know what you want
+
+70
+00:02:44,960 --> 00:02:48,220
+it to show you. One thing hasn't changed.
+
+71
+00:02:48,240 --> 00:02:50,700
+The Command Center has no send buttons.
+
+72
+00:02:50,720 --> 00:02:52,860
+It shows me what's waiting, but it doesn't
+
+73
+00:02:52,880 --> 00:02:55,500
+send anything. Every email still waits for
+
+74
+00:02:55,520 --> 00:02:58,060
+my approval. Agents prepare.
+
+75
+00:02:58,080 --> 00:03:00,140
+I approve. Then it sends.
+
+76
+00:03:00,160 --> 00:03:02,140
+Because a dashboard that can send emails
+
+77
+00:03:02,160 --> 00:03:04,700
+with one wrong tap is a dashboard I don't
+
+78
+00:03:04,720 --> 00:03:06,620
+want. Let's look back.
+
+79
+00:03:06,640 --> 00:03:09,500
+A few weeks ago, all of this was me, doing
+
+80
+00:03:09,520 --> 00:03:10,940
+everything by hand.
+
+81
+00:03:11,120 --> 00:03:14,460
+Now: 147 colleges researched.
+
+82
+00:03:14,480 --> 00:03:16,940
+111 personal proposals written in one
+
+83
+00:03:16,960 --> 00:03:20,140
+evening. Sent in safe batches of 25 an
+
+84
+00:03:20,160 --> 00:03:22,700
+hour. Replies checked twice a day.
+
+85
+00:03:22,720 --> 00:03:24,700
+And a briefing on my phone every morning
+
+86
+00:03:24,720 --> 00:03:27,820
+at 6:43. No new hires.
+
+87
+00:03:27,840 --> 00:03:30,770
+Just Claude, and the apps I already use.
+
+88
+00:03:30,800 --> 00:03:34,460
+So what's next? In 2027, two agents get a
+
+89
+00:03:34,480 --> 00:03:36,860
+lot more work: one that drafts my social
+
+90
+00:03:36,880 --> 00:03:39,020
+media posts, and one that helps produce
+
+91
+00:03:39,040 --> 00:03:40,800
+these YouTube videos.
+
+92
+00:03:41,040 --> 00:03:42,780
+Subscribe so you see them leave the
+
+93
+00:03:42,800 --> 00:03:45,020
+lounge. And if you want to build your own
+
+94
+00:03:45,040 --> 00:03:47,500
+AI office, every prompt I use is in my
+
+95
+00:03:47,520 --> 00:03:50,620
+playbook. The link is in the description.
+
+96
+00:03:50,640 --> 00:03:53,100
+Not ready yet? There's a free starter pack
+
+97
+00:03:53,120 --> 00:03:55,660
+with 10 of my sales prompts, also linked
+
+98
+00:03:55,680 --> 00:03:58,540
+below. Thanks for watching this year.
+
+99
+00:03:58,560 --> 00:03:59,680
+See you next time.
